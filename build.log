@@ -1,0 +1,197 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.careerguidance:backend-java >-------------------
+[INFO] Building career-guidance-backend 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ backend-java ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ backend-java ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 19 source files with javac [debug release 17] to target\classes
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AdminController.java:[53,17] cannot find symbol
+  symbol:   method setVerificationStatus(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AdminController.java:[72,17] cannot find symbol
+  symbol:   method setVerificationStatus(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[60,17] cannot find symbol
+  symbol:   method setFullName(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[61,17] cannot find symbol
+  symbol:   method setEmail(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[62,17] cannot find symbol
+  symbol:   method setPassword(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[63,17] cannot find symbol
+  symbol:   method setRole(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[64,17] cannot find symbol
+  symbol:   method setDegree(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[65,17] cannot find symbol
+  symbol:   method setVerificationStatus(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[69,21] cannot find symbol
+  symbol:   method setResumeFilePath(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[74,21] cannot find symbol
+  symbol:   method setStudentIdFilePath(java.lang.String)
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[94,77] cannot find symbol
+  symbol:   method getEmail()
+  location: variable loginRequest of type com.careerguidance.dto.LoginRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[103,21] cannot find symbol
+  symbol:   method getVerificationStatus()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[108,21] cannot find symbol
+  symbol:   method getVerificationStatus()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[115,73] cannot find symbol
+  symbol:   method getEmail()
+  location: variable loginRequest of type com.careerguidance.dto.LoginRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[115,98] cannot find symbol
+  symbol:   method getPassword()
+  location: variable loginRequest of type com.careerguidance.dto.LoginRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[120,37] constructor AuthResponse in class com.careerguidance.dto.AuthResponse cannot be applied to given types;
+  required: no arguments
+  found:    java.lang.String,java.lang.String,com.careerguidance.dto.AuthResponse.UserResponse
+  reason: actual and formal argument lists differ in length
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[136,68] cannot find symbol
+  symbol:   method getEmail()
+  location: variable request of type com.careerguidance.dto.ResetPasswordRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[144,48] cannot find symbol
+  symbol:   method getNewPassword()
+  location: variable request of type com.careerguidance.dto.ResetPasswordRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/dto/AuthResponse.java:[26,92] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/dto/AuthResponse.java:[26,75] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/dto/AuthResponse.java:[26,55] cannot find symbol
+  symbol:   method getFullName()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/dto/AuthResponse.java:[26,41] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/security/UserDetailsImpl.java:[34,58] cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/security/UserDetailsImpl.java:[37,21] cannot find symbol
+  symbol:   method getId()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/security/UserDetailsImpl.java:[38,21] cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/security/UserDetailsImpl.java:[39,21] cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AppointmentController.java:[66,28] cannot find symbol
+  symbol:   method setStatus(java.lang.String)
+  location: variable appointment of type com.careerguidance.model.Appointment
+[INFO] 27 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.347 s
+[INFO] Finished at: 2026-03-31T19:48:17+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.11.0:compile (default-compile) on project backend-java: Compilation failure: Compilation failure: 
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AdminController.java:[53,17] cannot find symbol
+[ERROR]   symbol:   method setVerificationStatus(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AdminController.java:[72,17] cannot find symbol
+[ERROR]   symbol:   method setVerificationStatus(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[60,17] cannot find symbol
+[ERROR]   symbol:   method setFullName(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[61,17] cannot find symbol
+[ERROR]   symbol:   method setEmail(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[62,17] cannot find symbol
+[ERROR]   symbol:   method setPassword(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[63,17] cannot find symbol
+[ERROR]   symbol:   method setRole(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[64,17] cannot find symbol
+[ERROR]   symbol:   method setDegree(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[65,17] cannot find symbol
+[ERROR]   symbol:   method setVerificationStatus(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[69,21] cannot find symbol
+[ERROR]   symbol:   method setResumeFilePath(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[74,21] cannot find symbol
+[ERROR]   symbol:   method setStudentIdFilePath(java.lang.String)
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[94,77] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable loginRequest of type com.careerguidance.dto.LoginRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[103,21] cannot find symbol
+[ERROR]   symbol:   method getVerificationStatus()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[108,21] cannot find symbol
+[ERROR]   symbol:   method getVerificationStatus()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[115,73] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable loginRequest of type com.careerguidance.dto.LoginRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[115,98] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable loginRequest of type com.careerguidance.dto.LoginRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[120,37] constructor AuthResponse in class com.careerguidance.dto.AuthResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    java.lang.String,java.lang.String,com.careerguidance.dto.AuthResponse.UserResponse
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[136,68] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable request of type com.careerguidance.dto.ResetPasswordRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AuthController.java:[144,48] cannot find symbol
+[ERROR]   symbol:   method getNewPassword()
+[ERROR]   location: variable request of type com.careerguidance.dto.ResetPasswordRequest
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/dto/AuthResponse.java:[26,92] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/dto/AuthResponse.java:[26,75] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/dto/AuthResponse.java:[26,55] cannot find symbol
+[ERROR]   symbol:   method getFullName()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/dto/AuthResponse.java:[26,41] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/security/UserDetailsImpl.java:[34,58] cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/security/UserDetailsImpl.java:[37,21] cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/security/UserDetailsImpl.java:[38,21] cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/security/UserDetailsImpl.java:[39,21] cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type com.careerguidance.model.User
+[ERROR] /D:/22/fsad/project/career-guidance/backend-java/src/main/java/com/careerguidance/controller/AppointmentController.java:[66,28] cannot find symbol
+[ERROR]   symbol:   method setStatus(java.lang.String)
+[ERROR]   location: variable appointment of type com.careerguidance.model.Appointment
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
